@@ -1,0 +1,35 @@
+@import "tailwindcss";
+
+@layer base {
+  :root {
+    --vayra-bg: #FFFFFF;
+    --vayra-card: #EAF4FA;
+    --vayra-blue: #8DB7DE;
+    --vayra-navy: #102A43;
+    --vayra-teal: #16849A;
+  }
+
+  body {
+    background-color: #FFFFFF;
+    color: #102A43;
+    font-family: 'Inter', system-ui, -apple-system, sans-serif;
+  }
+
+  h1, h2, h3, h4 {
+    font-family: 'Plus Jakarta Sans', 'Inter', system-ui, sans-serif;
+  }
+}
+
+.vayra-card {
+  background-color: #FFFFFF;
+  border: 1px solid #D7E8F4;
+  border-radius: 1rem;
+  box-shadow: 0 4px 18px rgba(16, 42, 67, 0.05);
+}
+
+.vayra-card-soft {
+  background-color: #EAF4FA;
+  border: 1px solid #CEE3F2;
+  border-radius: 1rem;
+  box-shadow: 0 4px 16px rgba(16, 42, 67, 0.04);
+}
