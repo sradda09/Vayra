@@ -1,4 +1,4 @@
-# VAYRA – Together, We Fly
+# Vayra – Together, We Fly
 
 Interactive travel-tech prototype connecting passengers on similar routes and dates into coordinated airline group bookings and shared airport cabs, powered by a **Dynamic Recovery Engine**.
 
